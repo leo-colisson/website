@@ -1,4 +1,4 @@
-* Advanced Cryptogrphy (M2)
+* Advanced Cryptography (M2)
 
 ** CM
 

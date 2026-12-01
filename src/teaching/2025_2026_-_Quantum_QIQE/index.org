@@ -1,0 +1,12 @@
+* Quantum course QIQE
+
+** CM
+
+- CM 1 and 2: [[./quantum_course.pdf][ZX-calculus and MBQC]] (with [[https://leo-colisson.github.io/blenderpoint-web/index.html?video=https://leo.colisson.me/teaching/2025_2026_-_Quantum_QIQE/quantum_course-metadata.mp4][the (few) animations]], use a recent browser)
+
+** TD
+
+Most of the exercises are given in live during the course (cf slides), but I provide here a few extra exercises to continue to exercise, e.g. when you have finished the exercise on the slide.
+
+- TD 1: [[./quantum_course_td_01_zx.pdf][ZX-calculus]]
+

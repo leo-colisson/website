@@ -7,6 +7,14 @@ sectionTeaching: true
 
 Since the beginning of my PhD, I've been a teaching assistant in Python, Cryptology, Discrete Mathematics and C.
 
+** 2026-2027
+
+- First semester: **Cryptography Engineering (M2)**. See the [[./2025_2026_-_Crypto_eng/][page of the course]].
+- First semester: **Advanced cryptography (M2)**. See the [[./2024_2025_-_Advanced_crypto/][page of the course]].
+- First semester: **Quantum algorithms (M2)** (but my part is about ZX-calculus and quantum error correcting codes), that is part of the [[https://master-nanosciences.univ-grenoble-alpes.fr/academic-program/quantum-information-quantum-engineering/quantum-information-quantum-engineering-650370.kjsp][QIQE master]] and that I give with Ivan Šupić. See the [[./2025_2026_-_Quantum_QIQE/][page of my part of the course]].
+- Second semester: **Cryptography CSI (M2)**. See the [[./2025_2026_-_Crypto_CSI/][page of the course]].
+
+
 ** 2025-2026
 
 - First semester: **Cryptography Engineering (M2)**. See the [[./2025_2026_-_Crypto_eng/][page of the course]].

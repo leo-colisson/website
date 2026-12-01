@@ -1,4 +1,4 @@
-from tp_01_correction import *
+from tp_01 import *
 
 import unittest
 
@@ -78,7 +78,7 @@ class TestsTP01(unittest.TestCase):
         (res, reason) = verify(g, commitments, 0, openings0)
         self.assertEqual(res, True, f"The opening of 0 is not correct ({reason})")
         openings1 = open_phase(info_open, 1)
-        self.assertEqual(len(openings1), N + (n-1) * (E + R + N), f"The opening 0 has not the good length")
+        self.assertEqual(len(openings1), N + (n-1) * (E + R + N), f"The opening 1 has not the good length")
         (res, reason) = verify(g, commitments, 1, openings1)
         self.assertEqual(res, True, f"The opening of 1 is not correct ({reason})")
 
